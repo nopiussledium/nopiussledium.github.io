@@ -1,8 +1,8 @@
 <div class="posts" data-testid="blog-posts">
-    {% unless paginator.posts %}
+    {% unless site.posts %}
     <article><section class="post-content"><p>There are no blog posts</p></section></article>
     {% endunless %}
-    {% for post in paginator.posts %}
+    {% for post in site.posts %}
     <div class="post-teaser" data-testid="blog-post-teaser">
         {% if post.thumbnail %}
         <div class="post-img">
