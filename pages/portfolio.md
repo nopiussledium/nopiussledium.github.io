@@ -2,10 +2,9 @@
 layout: page
 title : Portfolio 
 permalink: /portfolio/
-subtitle: "Projects I am working on" 
-feature-img: "assets/img/pexels/computer.jpeg"
 position: 1
-tags: [Page]
 ---
+
+{% include pcb-header.html title="PORTFOLIO" subtitle="Things I have built" %}
 
 {% include portfolio.html %}

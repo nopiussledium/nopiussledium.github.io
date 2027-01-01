@@ -2,8 +2,9 @@
 layout: page
 title : Contact 
 permalink: /contact/
-subtitle: "Flick me a message" 
-feature-img: "assets/img/pexels/computer.jpeg"
 position: 4
-tags: [Page]
 ---
+
+{% include pcb-header.html title="CONTACT" subtitle="Flick me a message" %}
+
+{% include contact.html %}
