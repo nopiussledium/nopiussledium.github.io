@@ -4,6 +4,7 @@ title: "Bootstrap"
 bootstrap: true
 tags: [Bootstrap, Test]
 categories: [Demo]
+published: false
 ---
 
 This theme is compatible with Bootstrap if you choose to use it in your pages or posts.

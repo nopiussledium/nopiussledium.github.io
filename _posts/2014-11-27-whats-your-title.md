@@ -6,6 +6,7 @@ feature-img: assets/img/feature-img/story.jpeg
 author: mhagnumdw
 tags: [Test, Image]
 categories: [Demo]
+published: false
 ---
 
 This is an example of a post which includes a feature image that has a

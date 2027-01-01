@@ -2,6 +2,7 @@
 layout: post
 title: Font Awesome Icons
 tags: [Font Awesome, Icons]
+published: false
 ---
 
 This post showcases [Font Awesome](https://fontawesome.com) icons available in Type-on-Strap.
