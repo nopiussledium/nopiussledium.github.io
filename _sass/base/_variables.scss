@@ -64,20 +64,20 @@ html, html[data-theme="light"] {
   --blockquote: #eef7fa;
   --selection: #d4d4d4;
   --meta: #595959;
-  --link: #0072B5;
+  --link: #B54300;
   --header-background: #24292e;
   --header-text: #ffffff;
   --header-link: #383838;
   --code-background: #E0E0E0;
   --code-inline: #24292e;
   --text-shadow: #3f3f3f;
-  --text: #262626;
-  --h1: #262626;
-  --h2: #262626;
-  --h3: #262626;
-  --h4: #262626;
-  --h5: #262626;
-  --h6: #262626;
+  --text: #0F4C7F;
+  --h1: #B54300;
+  --h2: #B54300;
+  --h3: #B54300;
+  --h4: #B54300;
+  --h5: #B54300;
+  --h6: #B54300;
   --border: rgb(229, 229, 229);
   --blockquote-border: #9fd2e3;
   --kbd-background:    #eee;
@@ -87,24 +87,24 @@ html, html[data-theme="light"] {
 }
 
 html[data-theme="dark"] {
-  --background: #22272e; // brand, background
-  --blockquote: #373e47; // blockquote
-  --selection: #545d68; // selection
-  --meta: #909dab; // meta
-  --link: #00a8e0; // theme, link, link shadow header bg
-  --header-background: #2A3444; // Color before header image load
-  --header-text: #e7f3f4; // header text, feature img text
-  --header-link: #adbac7; // header link, search color
+  --background: #22272e;
+  --blockquote: #373e47;
+  --selection: #545d68;
+  --meta: #909dab;
+  --link: #FF9944;
+  --header-background: #2A3444;
+  --header-text: #e7f3f4;
+  --header-link: #adbac7;
   --code-background: #2A3444;
   --code-inline: #d9b600;
-  --text-shadow: #2d333b; // text shadow
-  --text: #cdd9e5; // text
-  --h1: #d40059; // headers
-  --h2: #b37eff;
-  --h3: #ff66c2;
-  --h4: #00af9e;
-  --h5: #6bac00;
-  --h6: #ff5c00;
+  --text-shadow: #2d333b;
+  --text: #7EB8E0;
+  --h1: #FF9944;
+  --h2: #FF9944;
+  --h3: #FF9944;
+  --h4: #FF9944;
+  --h5: #FF9944;
+  --h6: #FF9944;
   --border: rgba(255, 255, 255, 0.15);
   --blockquote-border: #546e7a;
   --kbd-background:    #3a3f4b;
