@@ -10,7 +10,7 @@ favicon: assets/favicon.ico                                                 # Ic
 
 # Header and footer text
 # header_text: something real or remove it                                    # Change Blog header text
-header_feature_image: assets/img/img/og-image.png
+header_feature_image: assets/img/header/og-image.png
 header_feature_image_responsive: true
 footer_text: >
   © Copyright 2027 Nopius Sledium
