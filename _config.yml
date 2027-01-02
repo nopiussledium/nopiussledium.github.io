@@ -5,7 +5,7 @@ url: "https://nopiussledium.github.io"
 # THEME-SPECIFIC CONFIGURATION
 title: Nopius Sledium                                   # site's title
 description: "Doing things is what I like to do!"       # used by search engines
-avatar: assets/img/triangle.png                         # Empty for no avatar in navbar
+avatar: assets/img/chip.svg                         # Empty for no avatar in navbar
 favicon: assets/favicon.ico                             # Icon displayed in the tab
 
 # Header and footer text
